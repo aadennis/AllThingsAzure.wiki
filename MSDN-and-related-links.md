@@ -34,3 +34,4 @@ MSDN on [new-quick](https://msdn.microsoft.com/en-us/library/azure/dn495183.aspx
 [MSDN "Backups"](https://azure.microsoft.com/en-us/blog/vm-image-blog-post) on "backups" in Azure Classic. https://azure.microsoft.com/en-us/blog/vm-image-blog-post/
 
 
+[This](https://azure.microsoft.com/en-gb/documentation/articles/virtual-machines-windows-classic-create-powershell/) is the page that tries to show the Azure Classic VM steps with which I started yesterday.
