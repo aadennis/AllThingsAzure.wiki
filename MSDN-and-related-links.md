@@ -28,3 +28,9 @@ This, btw, was the offending command line:
 `$myAdminPwd ="xxxxx"`
 
 `New-AzureQuickVM -Windows -name "Den22" -ImageName $VMImage -Password $myAdminPwd -AdminUsername $myAdminName -Location "East US"`
+
+MSDN on [new-quick](https://msdn.microsoft.com/en-us/library/azure/dn495183.aspx)
+
+[MSDN "Backups"](https://azure.microsoft.com/en-us/blog/vm-image-blog-post) on "backups" in Azure Classic. https://azure.microsoft.com/en-us/blog/vm-image-blog-post/
+
+
